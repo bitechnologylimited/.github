@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/bitechnologylimited/.github/main/banner.png" alt="BI TECHNOLOGY" width="100%"></p>
+
 <h1 align="center">BI TECHNOLOGY</h1>
 
 <p align="center"><b>Software development, AI integrations and digital growth.</b><br>
