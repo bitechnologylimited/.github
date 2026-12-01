@@ -20,14 +20,12 @@
 
 <h3 align="center">What we do</h3>
 
-<table align="center">
-<tr>
-  <td align="center" width="170"><br>🌐<br><b>Websites</b><br><sub>Fast, accessible, mobile-first</sub><br><br></td>
-  <td align="center" width="170"><br>🔍<br><b>SEO</b><br><sub>Found through organic search</sub><br><br></td>
-  <td align="center" width="170"><br>⚙️<br><b>Software &amp; SaaS</b><br><sub>MVPs and platforms that scale</sub><br><br></td>
-  <td align="center" width="170"><br>✨<br><b>AI integrations</b><br><sub>Automation in your own tools</sub><br><br></td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://bitechnology.co.uk/services/website-design"><img src="assets/cards/websites.svg" alt="Websites — fast, accessible, mobile-first" height="110"></a>
+  <a href="https://bitechnology.co.uk/services/seo"><img src="assets/cards/seo.svg" alt="SEO — found through organic search" height="110"></a>
+  <a href="https://bitechnology.co.uk/services/saas-development"><img src="assets/cards/software.svg" alt="Software & SaaS — MVPs and platforms that scale" height="110"></a>
+  <a href="https://bitechnology.co.uk/services/ai-integrations"><img src="assets/cards/ai.svg" alt="AI integrations — automation in your own tools" height="110"></a>
+</p>
 
 <br>
 
@@ -58,6 +56,8 @@
 
 <p align="center">
   <a href="https://www.trustpilot.com/review/bitechnology.co.uk"><img src="https://img.shields.io/badge/Trustpilot-4.8%2F5-00B67A?style=flat&logo=trustpilot&logoColor=white" alt="Trustpilot 4.8/5"></a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=bitechnologylimited&label=Profile%20views&color=12A1D8&style=flat" alt="Profile views">
 </p>
 
 <p align="center">
