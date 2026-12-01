@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5FAFE"/><stop offset="1" stop-color="#E3F2FC"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2BB0EE"/><stop offset="1" stop-color="#0A6FB3"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#1A8FD6" opacity=".16"/></pattern>
+    <clipPath id="c"><rect width="1280" height="320" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <rect x="860" y="0" width="420" height="320" fill="url(#dots)"/>
+    <circle cx="1150" cy="40" r="180" fill="#2BB0EE" opacity=".08"/>
+    <circle cx="1060" cy="330" r="120" fill="#0A6FB3" opacity=".06"/>
+    <g transform="translate(940 80)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="0" y="0" width="240" height="160" rx="16" fill="#fff" stroke="#D6EAF8" stroke-width="2"/>
+      <circle cx="22" cy="22" r="5" fill="#F87171" stroke="none"/>
+      <circle cx="40" cy="22" r="5" fill="#FBBF24" stroke="none"/>
+      <circle cx="58" cy="22" r="5" fill="#34D399" stroke="none"/>
+      <path d="M24 64l14 12-14 12" stroke="#1A8FD6" stroke-width="4"/>
+      <path d="M50 88h40" stroke="#1E2A44" stroke-width="4"/>
+      <path d="M24 116h120M24 136h80" stroke="#CFE4F3" stroke-width="6"/>
+      <path d="M160 116h50" stroke="#2BB0EE" stroke-width="6" opacity=".6"/>
+    </g>
+  </g>
+  <linearGradient id="bi" gradientUnits="userSpaceOnUse" x1="785" y1="203" x2="281" y2="820"><stop offset="0" stop-color="#20CCD2"/><stop offset="1" stop-color="#12A1D8"/></linearGradient>
+  <g transform="translate(80 88) scale(.1037) translate(-281 -203)" fill="url(#bi)">
+    <path d="M281 203H568C690 203 760 265 760 350C760 415 728 462 685 490C752 515 785 568 785 640C785 745 705 820 575 820H436V712H572C630 712 662 680 662 630C662 578 628 545 572 545H436V440H560C615 440 645 412 645 370C645 328 615 300 560 300H398V410H281Z"/>
+    <path d="M281 488C281 461 302 440 330 440H398V478C398 505 377 525 350 525H281Z"/>
+    <rect x="281" y="560" width="117" height="260"/>
+  </g>
+  <text x="154" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="3" fill="#1E2A44">BI TECHNOLOGY</text>
+  <text x="80" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#1E2A44">Software development, AI integrations and digital growth.</text>
+  <text x="80" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#5B6B82">Websites · Custom software · SaaS platforms · Practical AI</text>
+</svg>
