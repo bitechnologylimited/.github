@@ -32,7 +32,11 @@
 <h3 align="center">Products we build and run</h3>
 
 <p align="center">
-  <a href="https://bitechnology.co.uk/products"><b>StudyPie</b></a> &nbsp;·&nbsp; <a href="https://bitechnology.co.uk/products"><b>Thyonix</b></a><br>
+  <a href="https://studypie.co.uk"><img src="assets/btn/studypie.svg" alt="StudyPie" height="38"></a>&nbsp;&nbsp;
+  <a href="https://thyonix.com"><img src="assets/btn/thyonix.svg" alt="Thyonix" height="38"></a>
+</p>
+
+<p align="center">
   <sub>Running our own products keeps us close to subscriptions, integrations and real releases.</sub>
 </p>
 
