@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://bitechnology.co.uk"><img src="profile/assets/btn/website.svg" alt="Website" height="40"></a>&nbsp;
-  <a href="https://bitechnology.co.uk/contact"><img src="profile/assets/btn/start.svg" alt="Start a project" height="40"></a>&nbsp;
-  <a href="https://x.com/bitechnologyltd"><img src="profile/assets/btn/x.svg" alt="X" height="40"></a>&nbsp;
-  <a href="https://www.linkedin.com/company/bitechnologyltd"><img src="profile/assets/btn/linkedin.svg" alt="LinkedIn" height="40"></a>
+  <a href="https://bitechnology.co.uk"><img src="assets/btn/website.svg" alt="Website" height="40"></a>&nbsp;
+  <a href="https://bitechnology.co.uk/contact"><img src="assets/btn/start.svg" alt="Start a project" height="40"></a>&nbsp;
+  <a href="https://x.com/bitechnologyltd"><img src="assets/btn/x.svg" alt="X" height="40"></a>&nbsp;
+  <a href="https://www.linkedin.com/company/bitechnologyltd"><img src="assets/btn/linkedin.svg" alt="LinkedIn" height="40"></a>
 </p>
 
 <br>
@@ -34,7 +34,7 @@
 <h3 align="center">Products we build and run</h3>
 
 <p align="center">
-  <b>StudyPie</b> &nbsp;·&nbsp; <b>Thyonix</b><br>
+  <a href="https://bitechnology.co.uk/products"><b>StudyPie</b></a> &nbsp;·&nbsp; <a href="https://bitechnology.co.uk/products"><b>Thyonix</b></a><br>
   <sub>Running our own products keeps us close to subscriptions, integrations and real releases.</sub>
 </p>
 
